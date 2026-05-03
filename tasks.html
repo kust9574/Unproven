@@ -1,0 +1,77 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Задачи — Unproven</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header__container">
+            <a href="index.html" class="logo">Unproven</a>
+
+            <button class="burger" id="burgerBtn" aria-label="Меню">
+                <span></span><span></span><span></span>
+            </button>
+
+            <div class="theme-buttons">
+                <button class="theme-btn theme-btn--light" id="lightThemeBtn">Светлая</button>
+                <button class="theme-btn theme-btn--dark" id="darkThemeBtn">Тёмная</button>
+            </div>
+
+            <nav class="nav" id="nav">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="nav__link">Главная</a></li>
+                    <li><a href="tasks.html" class="nav__link">Задачи</a></li>
+                    <li><a href="index.html#join" class="nav__link">Присоединиться</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- КНОПКА ДОБАВИТЬ ЗАДАЧУ -->
+        <button class="add-task-btn" onclick="openAddTaskForm()">+ Добавить задачу</button>
+
+        <section class="tasks-page">
+            <div class="container">
+                <h1 class="section-title">Все задачи</h1>
+                <p class="tasks-page__subtitle">Здесь будут появляться ваши задачи (сохраняются после перезагрузки)</p>
+
+                <div class="tasks__grid" id="tasksGrid">
+                    <!-- Задачи будут загружаться из localStorage -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025 Unproven. Докажи навыки реальными задачами.</p>
+        </div>
+    </footer>
+
+    <!-- Модальное окно для добавления задачи -->
+    <div id="addTaskModal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeAddTaskForm()">&times;</span>
+            <h2>Добавить новую задачу</h2>
+            <form id="newTaskForm">
+                <input type="text" id="taskCompany" placeholder="Компания" required>
+                <input type="text" id="taskTitle" placeholder="Название задачи" required>
+                <textarea id="taskDesc" rows="3" placeholder="Описание задачи" required></textarea>
+                <div class="task-form-row">
+                    <input type="text" id="taskLevel" placeholder="Уровень (Junior/Middle)" required>
+                    <input type="text" id="taskDays" placeholder="Дней на выполнение" required>
+                </div>
+                <button type="submit" class="btn btn--primary">Добавить задачу</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

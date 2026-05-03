@@ -1,0 +1,104 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Платформа, где джуны и студенты доказывают навыки через реальные задачи от компаний">
+    <title>Unproven — докажи навыки реальными задачами</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header__container">
+            <a href="index.html" class="logo">Unproven</a>
+
+            <button class="burger" id="burgerBtn" aria-label="Меню">
+                <span></span><span></span><span></span>
+            </button>
+
+            <div class="theme-buttons">
+                <button class="theme-btn theme-btn--light" id="lightThemeBtn">Светлая</button>
+                <button class="theme-btn theme-btn--dark" id="darkThemeBtn">Тёмная</button>
+            </div>
+
+            <nav class="nav" id="nav">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="nav__link">Главная</a></li>
+                    <li><a href="tasks.html" class="nav__link">Задачи</a></li>
+                    <li><a href="#join" class="nav__link">Присоединиться</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- ГЕРОЙ -->
+        <section id="home" class="hero">
+            <div class="container">
+                <h1 class="hero__title">Докажи навыки <br>реальными задачами</h1>
+                <p class="hero__subtitle">Решай задачи от компаний, получай фидбек и офферы. <br>Студенты и джуны, ваш шанс заявить о себе.</p>
+                <a href="tasks.html" class="btn btn--primary">Смотреть задачи →</a>
+            </div>
+        </section>
+
+        <!-- КАК ЭТО РАБОТАЕТ -->
+        <section id="how-it-works" class="how-it-works">
+            <div class="container">
+                <h2 class="section-title">Как это работает</h2>
+                <div class="steps">
+                    <div class="step">
+                        <div class="step__number">01</div>
+                        <h3>Выбираешь задачу</h3>
+                        <p>Смотри список задач от компаний-партнёров. Выбирай ту, которая подходит под твой стек.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step__number">02</div>
+                        <h3>Решаешь и отправляешь</h3>
+                        <p>Выполняешь задание и присылаешь решение через форму на сайте.</p>
+                    </div>
+                    <div class="step">
+                        <div class="step__number">03</div>
+                        <h3>Получаешь результат</h3>
+                        <p>Компания даёт фидбек, а лучших приглашают на собеседование или стажировку.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ФОРМА ПРИСОЕДИНИТЬСЯ -->
+        <section id="join" class="join">
+            <div class="container">
+                <h2 class="section-title">Хочу участвовать</h2>
+                <div class="join__wrapper">
+                    <div class="join__info">
+                        <p>Оставь заявку — и мы пришлём тебе новые задачи под твой стек.</p>
+                    </div>
+                    <form class="join-form" id="joinForm">
+                        <input type="text" placeholder="Имя" required>
+                        <input type="email" placeholder="Email" required>
+                        <select required>
+                            <option value="">Твой стек</option>
+                            <option>Frontend (HTML/CSS/JS)</option>
+                            <option>Backend (Python/Node.js)</option>
+                            <option>Data Science / Аналитика</option>
+                            <option>Дизайн / UI/UX</option>
+                            <option>Другое</option>
+                        </select>
+                        <button type="submit" class="btn btn--primary">Отправить заявку</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025 Unproven. Докажи навыки реальными задачами.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
